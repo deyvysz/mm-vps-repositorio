@@ -32,9 +32,8 @@ Las direcciones IP están en `privado/`.
 3. Distribución y versión de Linux instalada.
 4. Si el disco es uno solo de 400 GB o si el plan permite volúmenes adicionales, para D-01 y B-06.
 5. Qué cubre el "Auto Backup" del proveedor (frecuencia, retención, si está en otra ubicación) y si el plan incluye instantáneas.
-6. Fecha de notificación de la orden de servicio. El plazo de habilitación es de 5 días calendario desde el día siguiente a esa fecha.
 
-Los puntos 2, 3 y 4 se pueden obtener con el script de solo lectura `scripts/verificacion/00-linea-base.sh`, si Deyvys autoriza la conexión. Los puntos 1, 5 y 6 dependen del proveedor o de la Entidad.
+Los puntos 2, 3 y 4 se pueden obtener con el script de solo lectura `scripts/verificacion/00-linea-base.sh`, si Deyvys autoriza la conexión. Los puntos 1 y 5 dependen del proveedor o de la Entidad.
 
 ## Diferencias con el TDR que Deyvys debe conocer
 

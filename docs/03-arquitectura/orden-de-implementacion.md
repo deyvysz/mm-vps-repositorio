@@ -6,7 +6,7 @@ El orden sigue tres criterios. Primero se decide todo lo que obliga a reinstalar
 
 ## Fase 0. Decisiones y datos (sin tocar el VPS)
 
-Decisiones DEC-001 a DEC-012 de `ESTADO.md`. Las que bloquean el inicio son la aplicación del repositorio (A-03), el sistema operativo, el diseño del disco de datos y el cifrado, porque cambiarlas después obliga a reinstalar. Las demás pueden cerrarse mientras avanzan las fases 1 a 3.
+Decisiones DEC-001 a DEC-012 de `ESTADO.md`. Las que bloquean el inicio son la confirmación de los requisitos de Nextcloud con su responsable (A-03), el sistema operativo, el diseño del disco de datos y el cifrado, porque cambiarlas después obliga a reinstalar. Las demás pueden cerrarse mientras avanzan las fases 1 a 3.
 
 Resultado: decisiones aprobadas en `docs/decisiones/`, diagrama de arquitectura en esta carpeta y borrador del Plan de Trabajo (A-02).
 
@@ -70,4 +70,4 @@ Jarvis ejecuta las pruebas del literal c desde fuera del servidor, valida la mat
 
 ## Riesgo de plazo
 
-El TDR da 5 días calendario para habilitar y presentar el producto, contados desde el día siguiente de notificada la orden. Las fases 0 a 10 no caben en 5 días si la fase 0 se demora. Hace falta la fecha de notificación para armar el cronograma del Plan de Trabajo.
+La orden se notificó el 11/12/2026, así que el producto vence el 16/12/2026. Al 14/12/2026 la fase 0 sigue abierta y quedan tres días calendario (14, 15 y 16/12) para las fases 1 a 10. Las decisiones que obligan a reinstalar (DEC-001 a DEC-004) y las que tienen costo o dependen de terceros (DEC-007 dominio y borde, DEC-008 destino del respaldo) se deben cerrar el 14/12/2026 para llegar. Si no se cierran a tiempo, Deyvys decide si se pide ampliación de plazo o se presenta con observaciones.

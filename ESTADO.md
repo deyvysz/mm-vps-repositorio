@@ -7,6 +7,9 @@ Actualizado: 14/12/2026 por Claude.
 ## Situación
 
 - Fase: 0, decisiones y datos. Nadie se ha conectado al VPS.
+- Orden de servicio notificada el 11/12/2026. Plazo de habilitación y presentación del producto: del 12/12/2026 al 16/12/2026 (5 días calendario).
+- Aplicación del repositorio: Nextcloud.
+- Repositorio: GitHub `deyvysz/mm-vps-repositorio`, privado.
 - Turno: Jarvis, revisión inicial del repositorio, de la matriz y del orden de implementación.
 - Siguiente paso de Claude: atender las observaciones de Jarvis y redactar las decisiones que Deyvys apruebe.
 - Requisitos validados: 0 de 37.
@@ -24,7 +27,7 @@ Las propuestas de Claude son puntos de partida para revisar con Jarvis; ninguna 
 
 | ID | Tema | Requisitos | Bloquea | Propuesta de Claude | Decide |
 | --- | --- | --- | --- | --- | --- |
-| DEC-001 | Aplicación del repositorio: SO, componentes, puertos, si tiene base de datos | A-03 | Todo | Ninguna; hay que preguntar al responsable de la aplicación | Entidad y Deyvys |
+| DEC-001 | Aplicación del repositorio: SO, componentes, puertos y base de datos | A-03 | Todo | Deyvys indicó Nextcloud el 14/12/2026. Nextcloud usa base de datos, así que E-01 incluye su respaldo. Falta que el responsable de la aplicación confirme SO, versión, base de datos, componentes y puertos (A-03 pide esa confirmación) | Responsable de la aplicación y Deyvys |
 | DEC-002 | Distribución y versión de Linux | B-04 | Fase 2 | Una versión LTS cuyo soporte estándar pase de la fecha de fin de la suscripción; verificar fechas en la página oficial antes de aprobar | Deyvys, según DEC-001 |
 | DEC-003 | Disco de datos separado y ampliable | D-01, B-06 | Fase 2 | Depende de si el plan tiene un solo disco. Opciones: LVM en el disco actual (puede exigir reinstalar) o volumen adicional del proveedor | Deyvys |
 | DEC-004 | Cifrado del volumen de datos y desbloqueo tras reinicio | C-05 | Fase 2 | LUKS en el volumen de datos; definir si el desbloqueo es manual por VPN o automático, y dónde vive la llave | Deyvys, revisa Jarvis |
@@ -41,7 +44,6 @@ Las propuestas de Claude son puntos de partida para revisar con Jarvis; ninguna 
 
 | Dato | Para qué | Quién lo da |
 | --- | --- | --- |
-| Fecha de notificación de la orden de servicio | Plazo de 5 días del producto y cronograma (A-02) | Deyvys |
 | Proveedor del VPS, ficha del plan y centro de datos | B-03, B-05, E-03 | Deyvys o proveedor |
 | Nombre y correo del responsable de TI de la Entidad | B-07, F-03, H-02, G-03 | Entidad |
 | Nombre y correo del responsable de la aplicación del repositorio | A-01, A-03, D-03 | Entidad |
@@ -50,8 +52,6 @@ Las propuestas de Claude son puntos de partida para revisar con Jarvis; ninguna 
 | Correo y teléfono de soporte, y quién atiende | G-02 | Deyvys |
 | Medio seguro para entregar credenciales | H-02 | Entidad y Deyvys |
 | Uso de IPv6: se publica o se bloquea | C-01, C-04 | Deyvys, revisa Jarvis |
-| Metodología GPASS (CLAUDE.md, AGENTS.md, ESTADO.md de ese proyecto) | Alinear este repositorio a la forma de trabajo acordada | Deyvys |
-| Ubicación definitiva del repositorio privado (GitHub o carpeta local) | Publicarlo para Jarvis | Deyvys |
 
 ## Observaciones abiertas
 
@@ -67,4 +67,5 @@ Jarvis registra aquí lo que no cumple. Claude responde debajo de cada observaci
 
 ## Bitácora de sincronización
 
+- 14/12/2026, Claude: Deyvys confirma la notificación de la orden el 11/12/2026 (producto al 16/12/2026), la aplicación Nextcloud y la cuenta de GitHub deyvysz. Este proyecto no toma nada de otros proyectos.
 - 14/12/2026, Claude: repositorio creado con README, CLAUDE.md, AGENTS.md, este archivo, transcripción del TDR por requisito (37 requisitos más los cuatro literales del producto), matriz de cumplimiento con todos los requisitos sin evidencia, línea base a partir de la captura del panel, orden de implementación en 11 fases y script de línea base de solo lectura sin ejecutar. Pasa a Jarvis para revisión inicial.

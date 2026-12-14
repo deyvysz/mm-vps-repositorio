@@ -2,7 +2,7 @@
 
 Implementación del servicio "Almacenamiento de información a través de la nube, para el repositorio institucional de MINSA Móvil" (UE 151), según el TDR v1 que está en `docs/01-tdr/`.
 
-Este repositorio es independiente del proyecto GPASS. No comparte código, credenciales ni historial con él.
+Aplicación del repositorio: Nextcloud (indicado por Deyvys el 14/12/2026). Su instalación la hace por separado el responsable de la aplicación; este proyecto entrega el servidor listo.
 
 ## Quién hace qué
 

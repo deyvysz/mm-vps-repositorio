@@ -2,7 +2,7 @@
 
 TDR: `docs/01-tdr/TDR_Servicio_VPS_Repositorio_MM_v1.docx`. Texto literal de cada requisito: `docs/01-tdr/requisitos.md`.
 
-Actualizado: 14/12/2026. Ningún requisito tiene evidencia todavía.
+Actualizado: 14/12/2026. Ningún requisito tiene evidencia todavía. Producto único: hasta el 16/12/2026 (orden notificada el 11/12/2026).
 
 ## Estados
 
@@ -23,7 +23,7 @@ Momento: H = se cumple en la habilitación (producto único); R = recurrente dur
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A-01 | Reunión de inicio y acta suscrita | H | Acta firmada (PDF) y editable | Acta con fecha, asistentes del área usuaria y del responsable de la aplicación, acuerdos y firmas | P-a | Pendiente de decisión | Falta fecha de reunión y nombres de los participantes |
 | A-02 | Plan de Trabajo con cronograma, hitos, responsables de la Entidad y criterios de aceptación | H | Plan de Trabajo (docx y PDF) | Contiene los cuatro elementos; criterios iguales a esta matriz | P-a | Sin evidencia | El TDR deja en blanco el responsable del área usuaria |
-| A-03 | Confirmar con el responsable de la aplicación SO, componentes y puertos | H | Acta o correo del responsable de la aplicación | Lista de SO, componentes y puertos firmada o enviada por el responsable | P-a | Pendiente de decisión | Bloquea B-04, C-01, D-01, E-01 y F-01. No se sabe qué aplicación se instalará |
+| A-03 | Confirmar con el responsable de la aplicación SO, componentes y puertos | H | Acta o correo del responsable de la aplicación | Lista de SO, componentes y puertos firmada o enviada por el responsable | P-a | Pendiente de decisión | Aplicación: Nextcloud (Deyvys, 14/12/2026). Falta la confirmación del responsable de la aplicación sobre SO, base de datos, componentes y puertos. Bloquea B-04, C-01, D-01, E-01 y F-01 |
 
 ## b) Servidor virtual
 
