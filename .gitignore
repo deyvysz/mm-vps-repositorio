@@ -1,0 +1,23 @@
+# Datos sensibles: nunca se versionan
+privado/
+*.key
+*.pem
+id_*
+!id_*.pub
+*.ovpn
+*.conf.local
+wg*.conf
+.env
+.env.*
+secrets/
+*.kdbx
+
+# Salidas temporales de scripts
+*.tmp
+salida/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
